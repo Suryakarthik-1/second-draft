@@ -8,8 +8,8 @@ The coach chooses a reasoning skill, such as testing an assumption. Second Draft
 
 The coach uses the same 0–2 rubric for both answers. A higher score means the revision met more of the rubric on that exercise. To find out whether the learner can apply the skill independently, I'd give them a fresh scenario a week later without the prompt.
 
-## Where I stepped in and where AI helped
+## Publishing and testing
 
-I suggested publishing through ChatGPT Pages so reviewers could open the assignment directly. When the first version still pointed to localhost, I asked for a browser link that would work without installing anything. We used ChatGPT Sites to host the working app because the coach and learner needed to share a round.
+I decided to publish the prototype through ChatGPT so reviewers could open it in a browser without installing anything. I chose ChatGPT Pages as the starting point, and the live app runs on ChatGPT Sites so the coach and learner can access the same round.
 
-AI helped shape the exercise and rubric, write the prototype, and adapt it for hosting. I tried the published flow and found that choosing an exercise and creating a round produced an error. I reported it. AI reproduced the problem in the browser, fixed the form, and verified the full flow in two tabs, from creating a round to seeing the coach's score as the learner.
+I used AI during planning, coding, and deployment. When I tried the live demo, I found that the form failed when I created a round. I reported the bug, and AI helped diagnose and fix it. The full flow was then checked in two tabs, from creating a round to seeing the published score.
