@@ -1,0 +1,36 @@
+:root {color-scheme:light; font: 16px/1.55 system-ui,sans-serif; color:#172e3c; background:#eaf3f5; --ink:#172e3c; --accent:#145857; --line:#bfd1d6}
+* {box-sizing:border-box}
+body {margin:0}
+header {display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:1rem max(1rem,calc((100% - 50rem)/2));border-bottom:1px solid var(--line);background:#f8fcfc}
+header a {font-weight:800;text-decoration:none;white-space:nowrap;color:var(--ink)}
+header span {font-size:.85rem}
+main {max-width:52rem;margin:0 auto;padding:clamp(1rem,4vw,2rem) 1rem 4rem}
+h1,h2,h3,p {margin:0 0 .7rem}
+h1,h2 {font-family:Georgia,serif;line-height:1.1}
+h1 {font-size:clamp(2.5rem,7vw,4.5rem);letter-spacing:-.045em;max-width:12ch}
+h2 {font-size:1.65rem}
+p {max-width:68ch}
+a {color:var(--accent)}
+.intro {padding:1.5rem 0}
+section {background:#fbfefe;border:1px solid var(--line);border-radius:12px;margin:1rem 0;padding:clamp(1rem,4vw,1.6rem)}
+.scenario {background:#dbecef;border-left:.35rem solid var(--accent)}
+fieldset {border:0;padding:0;margin:1rem 0}
+legend,.role,form > label,section > label {font-weight:650}
+.option {display:flex;align-items:flex-start;gap:.7rem;padding:.9rem .75rem;margin:.45rem 0;border:1px solid var(--line);border-radius:7px;cursor:pointer}
+.option:has(input:checked) {outline:2px solid var(--accent);background:#eaf5f3}
+.option small {display:block}
+input[type=radio] {accent-color:var(--accent)}
+button,textarea,input,select {font:inherit}
+button {background:var(--accent);color:white;border:0;border-radius:6px;padding:.65rem 1rem;font-weight:700;cursor:pointer;margin-top:.55rem}
+textarea,input[readonly],select {display:block;width:100%;padding:.5rem .65rem;margin:.4rem 0 .8rem;border:1px solid #75949e;border-radius:5px;color:var(--ink);background:white}
+textarea {resize:vertical}
+:focus-visible {outline:3px solid #92500d;outline-offset:3px}
+.steps {display:flex;flex-wrap:wrap;column-gap:2.2rem;row-gap:.6rem;padding-left:1.25rem}
+.steps li[aria-current] {font-weight:750;text-decoration:underline;text-underline-offset:4px}
+.compare {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article {background:#eaf3f5;padding:1rem;border-radius:6px}
+.answer {white-space:pre-wrap;overflow-wrap:anywhere}
+summary {cursor:pointer;margin:.6rem 0}
+.score {font-weight:750;font-size:1.6rem}
+.error {color:#8a2121;font-weight:700}
+@media(max-width:520px) {.compare {grid-template-columns:1fr}}
